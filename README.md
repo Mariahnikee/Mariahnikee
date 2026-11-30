@@ -2,7 +2,7 @@
 
 **Software Developer · Technical SEO · AI Product Engineering**
 
-I build websites and web products that load fast, work on every screen and can be found on search. I'm a Software Developer at **AYO LLC**, building client websites and booking pages with React and Next.js, and I completed and earned my certificate in **HNG Internship 15 (AI Product Engineering)** with Team Cybertron.
+I build modern web applications, business websites, and digital experiences that solve real-world problems. I completed **HNG Internship 15 (AI Product Engineering)** with Team Cybertron.
 
 I work with AI coding agents using a review-first approach: read the diff, test the change, and check it against the issue.
 
